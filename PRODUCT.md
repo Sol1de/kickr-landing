@@ -25,7 +25,7 @@ Une arrivée en ESN aujourd'hui : accès en attente, poste à installer, docs é
 
 ## Brand Commitments
 - Nom : « Kickr. » avec le point en accent.
-- Logos : `kickr-pitch/src/assets/kickr-logo-white.svg`, `kickr-logo-dark.svg`.
+- Logos : `kickr-pitch/src/assets/kickr-logo.svg`, `kickr-logo-dark.svg`.
 - DA héritée du pitch (`kickr-pitch/src/theme/kickr.scss`), détaillée dans DESIGN.md.
 - Langue : français.
 

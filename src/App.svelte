@@ -10,7 +10,7 @@
   import Check from '@lucide/svelte/icons/check'
   import KeyRound from '@lucide/svelte/icons/key-round'
   import RefreshCw from '@lucide/svelte/icons/refresh-cw'
-  import logo from './assets/kickr-logo-white.svg'
+  import logo from './assets/kickr-logo.svg'
 
   const nav = [
     ['#probleme', 'Le problème'],
@@ -127,7 +127,7 @@
             <p class="text-body-l text-heading" role="status">Merci, vous serez prévenu à l’ouverture.</p>
           {:else}
             <label for="email" class="sr-only">Adresse e-mail professionnelle</label>
-            <Input id="email" type="email" required autocomplete="email" placeholder="vous@esn.fr" class="sm:w-66" />
+            <Input id="email" type="email" required autocomplete="email" placeholder="email@example.com" class="sm:w-66" />
             <Button type="submit" size="lg">Rejoindre la liste d’attente</Button>
           {/if}
         </form>
@@ -353,6 +353,6 @@
 <footer class="border-t py-12">
   <div class="page flex items-center">
     {@render brand()}
-    <span class="ml-auto text-sm text-muted-foreground">© 2026 Kickr · en préparation</span>
+    <span class="ml-auto text-sm text-muted-foreground">© 2026 Kickr</span>
   </div>
 </footer>
