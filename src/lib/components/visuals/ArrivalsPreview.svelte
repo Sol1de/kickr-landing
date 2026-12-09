@@ -24,14 +24,13 @@
 </script>
 
 <div class="relative min-w-0 flex-1" aria-hidden="true">
-  <!-- Mobile : écran entier. Desktop : ouvert à droite, il sort de la page sous le fondu. -->
-  <div class="overflow-hidden rounded-3xl border bg-card p-2 lg:rounded-r-none lg:border-r-0 lg:pr-0">
-    <div class="overflow-hidden rounded-2xl border bg-card lg:rounded-r-none lg:border-r-0">
+  <div class="overflow-hidden rounded-3xl border bg-card p-2 max-lg:rounded-b-none max-lg:border-b-0 max-lg:pb-0 lg:rounded-r-none lg:border-r-0 lg:pr-0">
+    <div class="overflow-hidden rounded-2xl border bg-card max-lg:rounded-b-none max-lg:border-b-0 lg:rounded-r-none lg:border-r-0">
       <div class="flex items-center gap-3 border-b px-6 py-4">
         <span class="text-heading">Arrivées · agence Lyon</span>
         <span class="ml-auto font-mono text-pill whitespace-nowrap text-muted-foreground">4 à venir</span>
       </div>
-      <div class="flex flex-col gap-6 p-6 lg:pr-0">
+      <div class="flex flex-col gap-6 p-6 max-lg:pb-0 lg:pr-0">
         <div class="flex items-end gap-6 lg:whitespace-nowrap">
           <div class="flex flex-col gap-1">
             <span class="text-h4 text-heading">Camille Roux</span>
@@ -55,7 +54,7 @@
             </div>
           {/each}
         </div>
-        <div class="rounded-lg border bg-background lg:rounded-r-none lg:border-r-0">
+        <div class="rounded-lg border bg-background max-lg:rounded-b-none max-lg:border-b-0 lg:rounded-r-none lg:border-r-0">
           {#each checklist as row, i}
             <div class={['flex items-center gap-4 p-4', i < checklist.length - 1 && 'border-b']}>
               <row.icon class="size-5 shrink-0" strokeWidth={1.75} />
@@ -72,6 +71,9 @@
       </div>
     </div>
   </div>
+  <div
+    class="pointer-events-none absolute inset-x-0 bottom-0 h-1/4 max-h-49.5 bg-linear-to-b from-transparent via-background/75 via-55% to-background lg:hidden"
+  ></div>
   <div
     class="pointer-events-none absolute inset-y-0 right-0 hidden w-1/4 lg:block max-w-49.5 bg-linear-to-r from-transparent via-background/75 via-55% to-background"
   ></div>

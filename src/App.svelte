@@ -7,6 +7,7 @@
   import WhyKickr from '$lib/components/sections/WhyKickr.svelte'
   import Pricing from '$lib/components/sections/Pricing.svelte'
   import Faq from '$lib/components/sections/Faq.svelte'
+  import Cta from '$lib/components/sections/Cta.svelte'
   import Footer from '$lib/components/sections/Footer.svelte'
 </script>
 
@@ -19,5 +20,6 @@
   <WhyKickr />
   <Pricing />
   <Faq />
+  <Cta />
 </main>
 <Footer />
