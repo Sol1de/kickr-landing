@@ -29,7 +29,7 @@
 
 <section class="overflow-hidden pt-16 md:pt-24 lg:pl-[max(20px,calc(50%-600px))]">
   <div class="flex flex-col gap-12 lg:flex-row lg:items-center">
-    <div class="flex shrink-0 flex-col gap-6 px-5 `lg:w-130 lg:px-0">
+    <div class="flex shrink-0 flex-col gap-6 px-5 lg:w-130 lg:px-0">
       <h1 class="text-h1-m text-heading md:text-h1">Vos consultants facturent dès le premier jour</h1>
       <p class="text-body-l text-muted-foreground">
         Kickr prépare les accès, le poste, les docs et l’équipe avant l’arrivée. Le responsable delivery suit chaque
