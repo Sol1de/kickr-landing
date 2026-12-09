@@ -13,7 +13,7 @@
   ]
 </script>
 
-<section id="probleme" class="page flex flex-col gap-12 pt-16 md:pt-32 lg:flex-row lg:gap-16">
+<section id="probleme" class="page flex flex-col gap-8 pt-16 md:pt-32 lg:flex-row lg:gap-16">
   <div class="lg:w-114 lg:shrink-0">
     <SectionHeader title="Une arrivée en ESN, aujourd’hui" lede="À chaque recrutement, et à chaque nouvelle mission, les mêmes blocages repoussent le premier jour facturable." />
   </div>

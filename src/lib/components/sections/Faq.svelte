@@ -11,7 +11,7 @@
   ]
 </script>
 
-<section id="faq" class="page flex flex-col gap-12 py-16 md:py-32 lg:flex-row lg:gap-16">
+<section id="faq" class="page flex flex-col gap-8 py-16 md:py-32 lg:flex-row lg:gap-16">
   <div class="lg:w-114 lg:shrink-0">
     <SectionHeader title="Questions fréquentes" />
   </div>

@@ -132,10 +132,6 @@
   --text-h1--line-height: 4.25rem;
   --text-h1--letter-spacing: -0.035em;
   --text-h1--font-weight: 600;
-  --text-h1-m: 2.5rem;
-  --text-h1-m--line-height: 2.75rem;
-  --text-h1-m--letter-spacing: -0.035em;
-  --text-h1-m--font-weight: 600;
   --text-h2: 3rem;
   --text-h2--line-height: 3.25rem;
   --text-h2--letter-spacing: -0.035em;
@@ -162,17 +158,16 @@
   --text-stat--line-height: 7.5rem;
   --text-stat--letter-spacing: -0.05em;
   --text-stat--font-weight: 600;
-  --text-stat-m: 4.5rem;
-  --text-stat-m--line-height: 4.5rem;
-  --text-stat-m--letter-spacing: -0.05em;
-  --text-stat-m--font-weight: 600;
 }
 
 @utility page {
   width: 100%;
   max-width: 1240px;
   margin-inline: auto;
-  padding-inline: 20px;
+  padding-inline: 16px;
+  @media (width >= 48rem) {
+    padding-inline: 20px;
+  }
 }
 
 @layer base {

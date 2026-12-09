@@ -11,7 +11,7 @@
   ]
 </script>
 
-<section class="page flex flex-col gap-12 pt-16 md:pt-32 lg:flex-row lg:gap-16">
+<section class="page flex flex-col gap-8 pt-16 md:pt-32 lg:flex-row lg:gap-16">
   <div class="lg:w-114 lg:shrink-0">
     <SectionHeader title="Un seul outil à la place de trois" lede="Aujourd’hui, une ESN assemble un ERP de gestion, un outil de parcours et un connecteur de comptes." />
   </div>

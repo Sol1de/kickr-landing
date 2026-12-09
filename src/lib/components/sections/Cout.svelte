@@ -18,20 +18,35 @@
   ]
 </script>
 
-<section class="page flex flex-col gap-12 pt-16 md:pt-32">
+<section class="page flex flex-col gap-8 pt-16 md:gap-12 md:pt-32">
   <div class="max-w-180">
     <SectionHeader title="1 à 3 jours non facturés à chaque arrivée" lede="Un consultant qui attend ses accès ou installe son poste ne facture pas. La perte se lit directement dans les CRA." />
   </div>
 
-  <Card.Root class="gap-4 p-5 md:p-8">
-    <div class="grid grid-cols-5 items-center gap-2 md:grid-cols-[148px_repeat(5,minmax(0,1fr))_148px]">
-      <span class="hidden md:block"></span>
+  <Card.Root class="gap-6 p-8 md:gap-4">
+    {#each [{ label: 'Sans Kickr', billed: 2 }, { label: 'Avec Kickr', billed: 5 }] as row}
+      <div class="flex flex-col gap-3 md:hidden">
+        <div class="flex items-baseline justify-between gap-4 whitespace-nowrap">
+          <span class="text-h4 text-heading">{row.label}</span>
+          <span class="flex items-baseline gap-1">
+            <span class={['text-h3', row.billed === 5 ? 'text-primary' : 'text-heading']}>{row.billed} j</span>
+            <span class="text-sm text-muted-foreground">facturés sur 5</span>
+          </span>
+        </div>
+        <div class="flex gap-1">
+          {#if row.billed < 5}<span class="h-3 rounded-full bg-border" style:flex={5 - row.billed}></span>{/if}
+          <span class="h-3 rounded-full bg-primary" style:flex={row.billed}></span>
+        </div>
+      </div>
+    {/each}
+    <div class="hidden grid-cols-[148px_repeat(5,minmax(0,1fr))_148px] items-center gap-2 md:grid">
+      <span></span>
       {#each ['lun.', 'mar.', 'mer.', 'jeu.', 'ven.'] as d}
         <span class="text-center font-mono text-pill text-muted-foreground">{d}</span>
       {/each}
-      <span class="hidden md:block"></span>
+      <span></span>
 
-      <span class="col-span-5 pt-4 text-h4 text-foreground md:col-span-1 md:pt-0">Sans Kickr</span>
+      <span class="text-h4 text-foreground">Sans Kickr</span>
       {#each lost as cell}
         <div class="flex h-24 flex-col items-center justify-center gap-2 rounded-lg border text-sm text-muted-foreground">
           <cell.icon class="size-6 text-heading" strokeWidth={1.75} />{cell.label}
@@ -40,16 +55,16 @@
       <div class="col-span-2 flex h-24 flex-col items-center justify-center gap-2 rounded-lg bg-primary text-sm text-primary-foreground">
         <Check class="size-6" strokeWidth={1.75} />Facturé
       </div>
-      <div class="col-span-5 flex flex-col items-end md:col-span-1">
+      <div class="flex flex-col items-end">
         <span class="text-h2 text-heading">2 j</span>
         <span class="text-sm text-muted-foreground">facturés sur 5</span>
       </div>
 
-      <span class="col-span-5 pt-4 text-h4 text-heading md:col-span-1 md:pt-0">Avec Kickr</span>
+      <span class="text-h4 text-heading">Avec Kickr</span>
       <div class="col-span-5 flex h-24 flex-col items-center justify-center gap-2 rounded-lg bg-primary text-sm text-primary-foreground">
         <Check class="size-6" strokeWidth={1.75} />Facturé
       </div>
-      <div class="col-span-5 flex flex-col items-end md:col-span-1">
+      <div class="flex flex-col items-end">
         <span class="text-h2 text-primary">5 j</span>
         <span class="text-sm text-muted-foreground">facturés sur 5</span>
       </div>
@@ -61,8 +76,8 @@
 
   <div class="grid gap-6 md:grid-cols-[2fr_1fr_1fr]">
     <div class="flex flex-col gap-2 border-t pt-6">
-      <span class="text-h1-m whitespace-nowrap text-primary md:text-h1">12 k - 56 k €</span>
-      <p class="text-muted-foreground">par an pour une ESN de 150 salariés, en jours non facturés et en temps d’équipe</p>
+      <span class="text-h2 whitespace-nowrap text-primary md:text-h1">585 - 1 980 €</span>
+      <p class="text-muted-foreground">par an et par salarié, en jours non facturés et en temps d’équipe</p>
     </div>
     {#each stats as s}
       <div class="flex flex-col gap-2 border-t pt-6">
@@ -71,8 +86,8 @@
       </div>
     {/each}
   </div>
-  <p class="-mt-4 text-sm text-muted-foreground">
+  <p class="text-sm md:-mt-4 text-muted-foreground">
     Estimations Kickr, à confirmer par les premières mesures. Jours perdus par arrivée : hypothèse. TJM : Silkhom 2025 et
-    Le Monde Informatique. Temps par arrivée : Kolonell (éditeur). Taux d’arrivées : 14 à 19 % par an.
+    Le Monde Informatique. Temps par arrivée : Kolonell (éditeur).
   </p>
 </section>
