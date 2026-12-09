@@ -1,5 +1,4 @@
 <script lang="ts">
-  import * as Card from '$lib/components/ui/card'
   import Lock from '@lucide/svelte/icons/lock'
   import Laptop from '@lucide/svelte/icons/laptop'
   import FileText from '@lucide/svelte/icons/file-text'
@@ -12,7 +11,7 @@
   ]
 </script>
 
-<Card.Root class="gap-6 p-8 md:gap-4">
+<div class="flex flex-col gap-6">
   {#each [{ label: 'Sans Kickr', billed: 2 }, { label: 'Avec Kickr', billed: 5 }] as row}
     <div class="flex flex-col gap-3 md:hidden">
       <div class="flex items-baseline justify-between gap-4 whitespace-nowrap">
@@ -28,7 +27,7 @@
       </div>
     </div>
   {/each}
-  <div class="hidden grid-cols-[148px_repeat(5,minmax(0,1fr))_148px] items-center gap-2 md:grid">
+  <div class="hidden grid-cols-[148px_repeat(5,minmax(0,1fr))_148px] items-center gap-x-2 gap-y-6 md:grid">
     <span></span>
     {#each ['lun.', 'mar.', 'mer.', 'jeu.', 'ven.'] as d}
       <span class="text-center font-mono text-pill text-muted-foreground">{d}</span>
@@ -58,7 +57,4 @@
       <span class="text-sm text-muted-foreground">facturés sur 5</span>
     </div>
   </div>
-  <p class="pt-2 text-sm text-muted-foreground">
-    Cas haut de l’estimation : 3 jours perdus à attendre les accès, installer le poste et chercher les docs.
-  </p>
-</Card.Root>
+</div>

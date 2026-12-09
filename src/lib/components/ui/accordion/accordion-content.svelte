@@ -18,7 +18,7 @@
 >
 	<div
 		class={cn(
-			"pt-0 pr-11 pb-6 [&_a]:underline [&_a]:underline-offset-3 [&_a]:hover:text-foreground [&_p:not(:last-child)]:mb-4",
+			"pt-0 pr-11 pb-8 [&_a]:underline [&_a]:underline-offset-3 [&_a]:hover:text-foreground [&_p:not(:last-child)]:mb-4",
 			className
 		)}
 	>

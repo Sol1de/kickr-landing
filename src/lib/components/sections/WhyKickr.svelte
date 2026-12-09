@@ -5,15 +5,15 @@
   import RefreshCw from '@lucide/svelte/icons/refresh-cw'
 
   const reasons = [
-    { icon: Laptop, title: 'Le guide est sur le poste', text: 'Kickr est installé sur l’ordinateur du consultant et l’accompagne au moment où il configure ses outils. Pas un lien perdu dans un e-mail.' },
-    { icon: KeyRound, title: 'Les accès du client passent aussi par Kickr', text: 'En ESN, beaucoup d’accès sont créés par le client. Le manager les confie à Kickr, qui les transmet, avec l’historique de qui a reçu quoi.' },
-    { icon: RefreshCw, title: 'Chaque mission compte comme une arrivée', text: 'Un consultant qui change de client refait un parcours : le manager le relance en quelques minutes.' },
+    { icon: Laptop, title: 'Le guide est sur le poste', text: 'Pas un lien perdu dans un e-mail.' },
+    { icon: KeyRound, title: 'Les accès client aussi', text: 'Transmis par Kickr, avec l’historique.' },
+    { icon: RefreshCw, title: 'Chaque mission compte', text: 'Nouveau client, nouveau parcours en minutes.' },
   ]
 </script>
 
 <section class="page flex flex-col gap-8 pt-16 md:pt-32 lg:flex-row lg:gap-16">
   <div class="lg:w-114 lg:shrink-0">
-    <SectionHeader title="Un seul outil à la place de trois" lede="Aujourd’hui, une ESN assemble un ERP de gestion, un outil de parcours et un connecteur de comptes." />
+    <SectionHeader title="Un seul outil à la place de trois" />
   </div>
   <ul class="flex-1">
     {#each reasons as r}

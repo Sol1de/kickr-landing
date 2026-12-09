@@ -19,7 +19,6 @@
     <span class="text-h4 whitespace-nowrap text-primary">82 – 376 €</span>
   </div>
   <p class="text-sm text-muted-foreground">
-    Gain estimé : 585 à 1 980 € par arrivée, pour 14 à 19 % d’arrivées par an. Soit 1,4 à 6 fois le prix. Partie
-    pleine : hypothèse basse.
+    Estimation Kickr, hypothèse basse en plein.
   </p>
 </Card.Root>
