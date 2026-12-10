@@ -2,5 +2,13 @@ services:
   kickr-landing:
     build: .
     restart: unless-stopped
+    # No host port: Dokploy's Traefik routes the domain to port 80 (set it in the Domains tab).
     expose:
       - "80"
+    # Traefik only reaches containers on this network; without it you get a 502.
+    networks:
+      - dokploy-network
+
+networks:
+  dokploy-network:
+    external: true
