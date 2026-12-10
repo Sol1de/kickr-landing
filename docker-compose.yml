@@ -1,0 +1,6 @@
+services:
+  kickr-landing:
+    build: .
+    restart: unless-stopped
+    expose:
+      - "80"
