@@ -9,6 +9,7 @@
   import Faq from '$lib/components/sections/Faq.svelte'
   import Cta from '$lib/components/sections/Cta.svelte'
   import Footer from '$lib/components/sections/Footer.svelte'
+  import { Toaster } from 'svelte-sonner'
 </script>
 
 <Nav />
@@ -23,3 +24,10 @@
   <Cta />
 </main>
 <Footer />
+<Toaster
+  theme="dark"
+  position="top-right"
+  duration={5000}
+  style="--normal-bg: var(--color-card); --normal-text: var(--color-foreground); --normal-border: var(--color-border); --border-radius: var(--radius);"
+  toastOptions={{ class: 'font-sans text-body', classes: { icon: 'text-primary' } }}
+/>

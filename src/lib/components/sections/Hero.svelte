@@ -2,8 +2,7 @@
   import { Button } from '$lib/components/ui/button'
   import { Input } from '$lib/components/ui/input'
   import ArrivalsPreview from '$lib/components/visuals/ArrivalsPreview.svelte'
-
-  let joined = $state(false)
+  import { toast } from 'svelte-sonner'
 </script>
 
 <section class="overflow-hidden px-4 pt-8 md:px-5 md:pt-24 lg:pr-0 lg:pl-[max(20px,calc(50%-600px))]">
@@ -19,16 +18,13 @@
         class="flex flex-col gap-2 pt-4 sm:flex-row"
         onsubmit={(e) => {
           e.preventDefault()
-          joined = true
+          toast.success('Merci, vous serez prévenu à l’ouverture.')
+          e.currentTarget.reset()
         }}
       >
-        {#if joined}
-          <p class="text-body-l text-heading" role="status">Merci, vous serez prévenu à l’ouverture.</p>
-        {:else}
-          <label for="email" class="sr-only">Adresse e-mail professionnelle</label>
-          <Input id="email" type="email" required autocomplete="email" placeholder="email@example.com" class="sm:w-66" />
-          <Button type="submit" size="lg">Rejoindre la liste d’attente</Button>
-        {/if}
+        <label for="email" class="sr-only">Adresse e-mail professionnelle</label>
+        <Input id="email" type="email" required autocomplete="email" placeholder="email@example.com" class="sm:w-66" />
+        <Button type="submit" size="lg">Rejoindre la liste d’attente</Button>
       </form>
     </div>
 
